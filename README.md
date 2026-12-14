@@ -102,6 +102,15 @@ Designed and implemented a Windows-based Active Directory environment integrated
 
 - Investigated alerts and analyzed security incidents.
 
+- Integrated Sysmon for enhanced endpoint visibility.
+
+- Developed custom Wazuh detection rules and decoder for local router log forwarding.
+
+- Simulated attack scenarios for detection validation.
+
+- EDR configured to respond to attacks and gain knowlege and experience in incident response
+
+
  
 
 ### Detection Use Cases
@@ -142,13 +151,7 @@ Designed and implemented a Windows-based Active Directory environment integrated
 
 ### Future Enhancements
 
-- Integrate Sysmon for enhanced endpoint visibility.
-
-- Develop custom Wazuh detection rules.
-
 - Implement vulnerability management features.
-
-- Simulate attack scenarios for detection validation.
 
 - Explore SOAR and automated response workflows.
 
